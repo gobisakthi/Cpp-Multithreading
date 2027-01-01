@@ -30,7 +30,7 @@
       "id": "my-deposit-details",
       "name": "My Deposit Details",
       "sourceRepo": "MyDepositDetails",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "apkFile": "my-deposit-details-universal-debug.apk",
       "projectApk": "../MyDepositDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
     }

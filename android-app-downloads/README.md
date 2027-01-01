@@ -12,7 +12,7 @@ Release tag: **`personal-android-apks`** (same URL names every time; assets are 
 | My Savings (Investment Tracker) | 1.7.6 | [my-savings-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-savings-universal-debug.apk) |
 | My Kids Fees | 1.3.2 | [my-kids-fees-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-kids-fees-universal-debug.apk) |
 | My Bank Details | 1.3.3 | [my-bank-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-bank-details-universal-debug.apk) |
-| My Deposit Details | 1.0.2 | [my-deposit-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-deposit-details-universal-debug.apk) |
+| My Deposit Details | 1.0.3 | [my-deposit-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-deposit-details-universal-debug.apk) |
 
 Copy-paste URLs:
 
