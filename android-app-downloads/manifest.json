@@ -41,6 +41,14 @@
       "version": "1.0.3",
       "apkFile": "my-card-details-universal-debug.apk",
       "projectApk": "../MyCardDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
+    },
+    {
+      "id": "my-id-details",
+      "name": "My ID Details",
+      "sourceRepo": "MyIdDetails",
+      "version": "1.0.0",
+      "apkFile": "my-id-details-universal-debug.apk",
+      "projectApk": "../MyIdDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
     }
   ]
 }
