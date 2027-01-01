@@ -39,6 +39,7 @@ copy_apk "$(build_if_missing MyInvestmentTracker)" my-savings-universal-debug.ap
 copy_apk "$(build_if_missing KidsFeesTracker)" my-kids-fees-universal-debug.apk
 copy_apk "$(build_if_missing MyBankDetails)" my-bank-details-universal-debug.apk
 copy_apk "$(build_if_missing MyDepositDetails)" my-deposit-details-universal-debug.apk
+copy_apk "$(build_if_missing MyCardDetails)" my-card-details-universal-debug.apk
 
 if ! gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
   gh release create "$TAG" -R "$REPO" \
