@@ -1,0 +1,38 @@
+{
+  "releaseTag": "personal-android-apks",
+  "baseUrl": "https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks",
+  "apps": [
+    {
+      "id": "my-savings",
+      "name": "My Savings",
+      "sourceRepo": "MyInvestmentTracker",
+      "version": "1.7.6",
+      "apkFile": "my-savings-universal-debug.apk",
+      "projectApk": "../MyInvestmentTracker/app/build/outputs/apk/debug/app-universal-debug.apk"
+    },
+    {
+      "id": "my-kids-fees",
+      "name": "My Kids Fees",
+      "sourceRepo": "KidsFeesTracker",
+      "version": "1.3.2",
+      "apkFile": "my-kids-fees-universal-debug.apk",
+      "projectApk": "../KidsFeesTracker/app/build/outputs/apk/debug/app-universal-debug.apk"
+    },
+    {
+      "id": "my-bank-details",
+      "name": "My Bank Details",
+      "sourceRepo": "MyBankDetails",
+      "version": "1.3.3",
+      "apkFile": "my-bank-details-universal-debug.apk",
+      "projectApk": "../MyBankDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
+    },
+    {
+      "id": "my-deposit-details",
+      "name": "My Deposit Details",
+      "sourceRepo": "MyDepositDetails",
+      "version": "1.0.2",
+      "apkFile": "my-deposit-details-universal-debug.apk",
+      "projectApk": "../MyDepositDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
+    }
+  ]
+}
