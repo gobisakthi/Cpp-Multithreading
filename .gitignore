@@ -34,3 +34,5 @@ prog
 *.exe
 *.out
 *.app
+
+android-app-downloads/staging/
