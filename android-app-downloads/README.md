@@ -14,7 +14,7 @@ Release tag: **`personal-android-apks`** (same URL names every time; assets are 
 | My Bank Details | 1.3.4 | [my-bank-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-bank-details-universal-debug.apk) |
 | My Deposit Details | 1.0.4 | [my-deposit-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-deposit-details-universal-debug.apk) |
 | My Card Details | 1.0.3 | [my-card-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-card-details-universal-debug.apk) |
-| My ID Details | 1.0.0 | [my-id-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-id-details-universal-debug.apk) |
+| My ID Details | 1.0.1 | [my-id-details-universal-debug.apk](https://github.com/gobisakthi/Cpp-Multithreading/releases/download/personal-android-apks/my-id-details-universal-debug.apk) |
 
 Copy-paste URLs:
 

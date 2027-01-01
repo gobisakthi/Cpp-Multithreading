@@ -46,7 +46,7 @@
       "id": "my-id-details",
       "name": "My ID Details",
       "sourceRepo": "MyIdDetails",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apkFile": "my-id-details-universal-debug.apk",
       "projectApk": "../MyIdDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
     }
