@@ -38,7 +38,7 @@
       "id": "my-card-details",
       "name": "My Card Details",
       "sourceRepo": "MyCardDetails",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "apkFile": "my-card-details-universal-debug.apk",
       "projectApk": "../MyCardDetails/app/build/outputs/apk/debug/app-universal-debug.apk"
     }
